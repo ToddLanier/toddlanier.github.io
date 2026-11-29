@@ -721,6 +721,11 @@ body.emk-mode .project-box__lang:hover {
     color: #f5f5f5;
 }
 
+/* EMK project page box titles keep their original case */
+body.emk-mode .project-content .project-box__lang {
+    text-transform: none;
+}
+
 body.emk-mode menu {
     background-color: rgb(45, 45, 45);
     color: #f5f5f5;
