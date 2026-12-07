@@ -724,6 +724,7 @@ body.emk-mode .project-box__lang:hover {
 /* EMK project page box titles keep their original case */
 body.emk-mode .project-content .project-box__lang {
     text-transform: none;
+        padding: 20px;
 }
 
 body.emk-mode menu {

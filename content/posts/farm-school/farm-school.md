@@ -1,6 +1,6 @@
 ---
 title: FARM/SCHOOL
-order: 80
+order: 110
 image: /uploads/fs-famschool.png
 asset: https://farmschool.art/
 ---
